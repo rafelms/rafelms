@@ -1,83 +1,69 @@
-<div>
-  <img style="width: 100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=cobalt" />
-</div>
-
-<h1 align="center">Rafael Menezes - Fullstack Developer</h1>
-
-###
-
-<h2 align="left">Sobre mim</h2>
-
-###
-
-* Atualmente atuo como **Desenvolvedor Backend Júnior** no Governo do Estado do Tocantins, construindo e evoluindo sistemas governamentais (Certifica e SIGPLANO).
-* Focado no desenvolvimento de aplicações com **Java, Spring Boot, React e Tailwind CSS**.
-* Experiência prática na criação de **RESTful APIs, autenticação JWT, conteinerização com Docker e esteiras de CI/CD com GitHub Actions**.
-* Aplicação constante de boas práticas de engenharia de software: **Clean Code, princípios SOLID, Design Patterns e refatoração**.
-* Desenvolvendo em paralelo o "Bendito Doce", um sistema de fidelidade fullstack voltado para retenção de clientes.
-* Estudante de **Sistemas para Internet** no Instituto Federal do Tocantins (IFTO) - Campus Palmas.
-* Inglês técnico para leitura avançada e documentação.
-
-###
-
-<h2 align="left">Tecnologias e Ferramentas</h2>
-
-###
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=header&color=0:0f2027,100:2c5364" />
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+
+# Rafael Menezes
+
+<a href="https://rafaelmenezes.dev.br">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=620&lines=Desenvolvedor+Back-End+Java+%7C+Spring+Boot;CI%2FCD+%2B+DevSecOps+%2B+Observabilidade;LLMs+na+pr%C3%A1tica%3A+Spring+AI%2C+RAG%2C+pgvector" alt="Desenvolvedor Back-End Java" />
+</a>
+
+<p>
+  <a href="https://rafaelmenezes.dev.br"><img src="https://img.shields.io/badge/Portfólio-rafaelmenezes.dev.br-0f2027?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/rafael-menezes-de-santana-344802234/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:menezesrafaelsantana@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+</p>
+
 </div>
 
-###
+## Sobre mim
 
-<h2 align="left">Redes sociais / Contato</h2>
+Desenvolvedor **Java** no **Governo do Estado do Tocantins (SEDUC-TO)**, com foco em back-end.
+No sistema **Certifica**, fui responsável sozinho pela pipeline de **CI/CD**, pela parte de **DevSecOps** e pela **observabilidade**.
 
-###
+- 🏛️ **Hoje:** desenvolvimento e sustentação de sistemas com Spring Boot, Spring Security (RBAC), Hibernate/JPA, React e TypeScript, incluindo um sistema novo feito do zero em equipe
+- 🔐 **DevSecOps:** GitHub Actions com gitleaks, Semgrep (SAST) e Trivy (SCA) bloqueando PRs; imagens Docker não-root; segredos fora do código
+- 📈 **Observabilidade:** logs estruturados em JSON, endpoints `/health` e `/ready`, diagnóstico de falhas por componente
+- 🤖 **IA aplicada:** Spring AI, RAG, embeddings, pgvector, Ollama, Gemini e tool calling. No dia a dia uso Claude Code com SDD
+- 🌱 **Estudando agora:** AWS (EC2, IAM, ECR, S3, CloudWatch), Terraform e Prometheus
+- 🎓 Tecnologia em Sistemas para Internet: **IFTO**, campus Palmas (previsão de conclusão: 2028)
+- 🌎 Inglês avançado
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/rafael-menezes-de-santana-344802234/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="linkedin logo" />
-  </a>
-  <a href="https://www.instagram.com/rafel.ms/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="instagram logo" />
-  </a>
-  <a href="https://mail.google.com/mail/u/0/?fs=1&to=menezesrafaelsantana@gmail.com&tf=cm" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="28" alt="gmail logo" />
-  </a>
-</div>
+## Projetos em destaque
 
-###
+| Projeto | O que é | Stack |
+|---|---|---|
+| **[EduRAG](https://github.com/rafelms/EduRAG)** | API RAG sobre documentos educacionais. Responde citando a página da fonte. 59 testes contra PostgreSQL real, pipeline DevSecOps própria e uma CVE crítica real corrigida | Python, FastAPI, pgvector, Ollama, React, Docker, Nginx |
+| **[Voice AI Budgeting](https://github.com/rafelms/projeto-voice-ai)** | Assistente financeiro por voz: áudio multimodal, tool calling para executar ações e resposta em TTS | Java, Spring Boot, Spring AI, Gemini |
+| **[FaceID Security](https://github.com/rafelms/Projeto-FaceID)** | Reconhecimento facial (projeto acadêmico) | Python, Flask, OpenCV, dlib, Docker |
+| **[todoList Java Spring](https://github.com/rafelms/todoList-java-spring)** | API de tarefas com autenticação e conteinerização | Java, Spring Boot, Docker |
+
+## Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,spring,py,fastapi,postgres,mysql,docker,nginx,linux&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=githubactions,git,react,ts,tailwind,aws,terraform,prometheus&theme=dark" />
+</p>
+
+## Atividade
+
+<p align="center">
+  <!-- Gerado pela Action .github/workflows/metrics.yml (não depende de instância pública) -->
+  <img src="https://raw.githubusercontent.com/rafelms/rafelms/main/github-metrics.svg" alt="Métricas do GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rafelms&theme=github-dark-blue&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafelms/rafelms/output/pacman-contribution-graph-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rafelms/rafelms/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/rafelms/rafelms/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/rafelms/rafelms/output/pacman-contribution-graph.svg">
 </picture>
 
-###
+<p align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rafelms.rafelms&left_color=%230f2027&right_color=%232c5364&left_text=visitantes" />
+</p>
 
-<picture>
-  <source
-    srcset="https://github-readme-stats.vercel.app/api?username=rafelms&show_icons=true&theme=tokyonight"
-    media="(prefers-color-scheme: dark)"
-  />
-  <source
-    srcset="https://github-readme-stats.vercel.app/api?username=rafelms&show_icons=true&theme=default"
-    media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)"
-  />
-  <img src="https://github-readme-stats.vercel.app/api?username=rafelms&show_icons=true" />
-</picture>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=rafelms.rafelms&left_color=darkslategray" />
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=80&section=footer&color=0:0f2027,100:2c5364" />
